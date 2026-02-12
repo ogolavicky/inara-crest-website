@@ -88,7 +88,7 @@ export default function Contact() {
             <a href="tel:+254712582218" className="hover:text-blue-300 transition"> +254 712 582 218</a>
           </p>
           <p className="text-sm opacity-90">
-            Based in Nyeri, Kenya • We typically respond within 24 hours
+            Based in Nairobi, Kenya • We typically respond within 24 hours
           </p>
         </div>
       </div>
