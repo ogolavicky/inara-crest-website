@@ -38,19 +38,19 @@ export default function ServicesOverview() {
             </div>
           </div>
 
-          {/* Auditing Services */}
+          {/* FSC Services */}
           <div className="relative rounded-xl overflow-hidden shadow-lg h-96 group">
             <img
               src={auditingImg}
-              alt="Professional team conducting ISO management systems audit and compliance review"
+              alt="Professional team conducting FSC Training"
               className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent flex flex-col items-center justify-end pb-8 text-white text-center px-6">
               <h3 className="text-2xl md:text-3xl font-bold mb-3 drop-shadow-md">
-                Auditing Services
+                FSC Services
               </h3>
               <p className="text-base font-medium mb-6 max-w-xs drop-shadow line-clamp-3">
-                Management Systems, Quality, Environmental, Safety & Compliance Audits
+                Systems, Standards, Principles, Chain of Custody and  Compliance.
               </p>
               <Link
                 to="/services/auditing"

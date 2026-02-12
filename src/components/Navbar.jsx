@@ -16,7 +16,7 @@ export default function Navbar() {
             <img
               src={logo}
               alt="Inara Crest Consultants Logo"
-              className="h-10 w-auto object-contain"  // h-10 = 40px height; adjust if needed (e.g. h-12)
+              className="h-16 w-auto object-contain"  // h-10 = 40px height; adjust if needed (e.g. h-16)
             />
           </Link>
 
@@ -55,7 +55,7 @@ export default function Navbar() {
                   to="/services/auditing"
                   className="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-100 hover:text-blue-600"
                 >
-                  Auditing Services
+                  FSC Services
                 </Link>
                 <Link
                   to="/services/outsourcing"
